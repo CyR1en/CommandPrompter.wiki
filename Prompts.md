@@ -37,7 +37,7 @@ The example below shows the command with a prompt and a corresponding image for 
 /gamemode <-a &6&lWhat gamemode?{br}0. Survival{br}1. Creative{br}2. Adventure{br}3. Creative>
 ```
 
-![](https://i.imgur.com/aDNfv3j.png)
+<img src="https://i.imgur.com/aDNfv3j.png" style="zoom: 50%;" />
 
 # PlayerUI Prompt
 
@@ -58,7 +58,7 @@ The example below shows the command with a prompt and a corresponding image for 
 /mute <-p Who do you want to mute?>
 ```
 
-![](https://i.imgur.com/1aPNEWf.png)
+<img src="https://i.imgur.com/1aPNEWf.png" style="zoom:50%;" />
 
 
 
@@ -68,10 +68,11 @@ Sign UI is a new addition that was introduced on `Project Secundum` and was only
 
 | SignUI Prompt   |                                                              |
 | --------------- | ------------------------------------------------------------ |
-| Prompt Argument | `-p` (space after is required)                               |
+| Prompt Argument | `-s` (space after is required)                               |
 | Break lines     | Yes                                                          |
 | Color Support   | No. Due to limitations, for now, SignGUI does not support colors. |
 | Configurable    | No. (Will be configurable in the future)                     |
+| Dependency      | [ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/) |
 
 **Notable feature** (Subject to change)
 
