@@ -10,7 +10,7 @@ A text prompt is the most basic prompt type for CommandPrompter. It simply uses 
 
 **Example**
 
-The example below shows the command with a prompt and a corresponding image for its appearance
+The example below shows the command with a prompt and a corresponding image of its appearance
 
 ```
 /gamemode <&6&lWhat gamemode?{br}0. Survival{br}1. Creative{br}2. Adventure{br}3. Creative>
@@ -31,7 +31,7 @@ As the name suggests, anvil prompt uses the native anvil interface to prompt the
 
 **Example**
 
-The example below shows the command with a prompt and a corresponding image for its appearance
+The example below shows the command with a prompt and a corresponding image of its appearance
 
 ```
 /gamemode <-a &6&lWhat gamemode?{br}0. Survival{br}1. Creative{br}2. Adventure{br}3. Creative>
@@ -41,7 +41,7 @@ The example below shows the command with a prompt and a corresponding image for 
 
 # PlayerUI Prompt
 
-The player ui prompt uses the native inventory interface and places all of the online players into the it to allow players to select a player.
+The player UI prompt uses the native inventory interface and places all of the online players into it to allow players to select a player.
 
 | PlayerUI Prompt |                                                              |
 | --------------- | ------------------------------------------------------------ |
@@ -52,7 +52,7 @@ The player ui prompt uses the native inventory interface and places all of the o
 
 **Example**
 
-The example below shows the command with a prompt and a corresponding image for its appearance
+The example below shows the command with a prompt and a corresponding image of its appearance
 
 ```
 /mute <-p Who do you want to mute?>
@@ -82,7 +82,7 @@ Sign UI is a new addition that was introduced on `Project Secundum` and was only
 
 **Example**
 
-The examples below shows the command with a prompt and a corresponding image for its appearance
+The examples below shows the command with a prompt and a corresponding image of its appearance
 
 - Single Argument:
 
