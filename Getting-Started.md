@@ -1,5 +1,5 @@
 # Installation
-* Download the latest version of CommandPrompter at [SpigotMC](https://www.spigotmc.org/resources/commandprompter.47772/)
+* Download the latest version of CommandPrompter on [SpigotMC](https://www.spigotmc.org/resources/commandprompter.47772/)
 * Drag and drop the downloaded `.jar` file into your server's `plugins` folder.
 * Start the server and you're done!
 
