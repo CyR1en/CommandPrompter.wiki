@@ -3,7 +3,7 @@
 * Drag and drop the downloaded `.jar` file into your server's `plugins` folder.
 * Start the server and you're done!
 
-## Adding support to SignGUI
+#### Adding support to SignGUI
 _SignGUI was only tested on 1.17+ versions of Minecraft_
 * To add support for SignGUI, you need to download [ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/) and add it to your `plugins` folder
 
