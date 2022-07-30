@@ -1,3 +1,5 @@
+_Available on versions 0.1.28+ of CommandPrompter_
+
 Permission attachments allow players to have temporary access to command permissions. This was implemented to mitigate or potentially solve the problem that arises when a command is dispatched as OP or console for a player.
 
 ### How to use Permission Attachment
