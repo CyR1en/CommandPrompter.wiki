@@ -1,3 +1,5 @@
+_Available on versions 0.1.28+ of CommandPrompter_
+
 This feature is mainly to accommodate other chat plugins that have a higher event listener priority that breaks CommandPrompter's PromptResponseListener. 
 
 You can set the priority inside `prompt-config.yml` under `TextPrompt.Response-Listener-Priority`. By default it's set to DEFAULT, this just means that it's going to use whatever priority I've given to it in code (LOWEST). But you can change this value to [LOWEST, LOW, NORMAL, HIGH, HIGHEST].
