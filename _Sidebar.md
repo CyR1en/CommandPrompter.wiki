@@ -11,3 +11,4 @@
 - [SignUI Prompt](https://github.com/CyR1en/CommandPrompter/wiki/Prompts#signui-prompt)
 #### Additional Features:
 - [For plugins that doesn't support CommandPrompter](https://github.com/CyR1en/CommandPrompter/wiki/For-Plugins-That-Doesn't-Support-CommandPrompter)
+- [PromptResponseListener Priority](https://github.com/CyR1en/CommandPrompter/wiki/PromptResponseListener-Priority)
