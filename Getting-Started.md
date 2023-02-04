@@ -12,7 +12,7 @@ After the installation, CommandPrompter intercepts all of the commands that are 
 
 ### Additional Prompt Option
 An additional argument that you append at the beginning of the prompt changes the type of that prompt. By default, a prompt without an argument is going to be a `Text Prompt`. However, if we append the argument `-a ` (with a space), the prompt becomes an `Anvil Prompt`.
-To see all of the available prompt types, check [this page](https://github.com/CyR1en/CommandPrompter/wiki/Prompts) out.
+To see all of the available prompt types, check [this page](https://github.com/CyR1en/CommandPrompter/wiki/Prompts) out. And to learn more about Arguments check [Prompt and PromptQueue Arguments](https://github.com/CyR1en/CommandPrompter/wiki/Prompt-and-PromptQueue-Arguments)
 
 ### Example
 ```
