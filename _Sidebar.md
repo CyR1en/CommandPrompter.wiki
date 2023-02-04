@@ -10,6 +10,6 @@
 - [SignUI Prompt](https://github.com/CyR1en/CommandPrompter/wiki/Prompts#signui-prompt)
 #### Additional Features:
 - [Permission Attachment](https://github.com/CyR1en/CommandPrompter/wiki/Permission-Attachment)
-- [Prompt and PromptQueue Arguments]()
-- [For plugins that doesn't support CommandPrompter](https://github.com/CyR1en/CommandPrompter/wiki/For-Plugins-That-Doesn't-Support-CommandPrompter)
+- [Prompt and PromptQueue Arguments](https://github.com/CyR1en/CommandPrompter/wiki/Prompt-and-PromptQueue-Arguments)
+- [For plugins that don't support CommandPrompter](https://github.com/CyR1en/CommandPrompter/wiki/For-Plugins-That-Doesn't-Support-CommandPrompter)
 - [PromptResponseListener Priority](https://github.com/CyR1en/CommandPrompter/wiki/PromptResponseListener-Priority)
