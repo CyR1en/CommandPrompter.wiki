@@ -35,4 +35,5 @@ Here is the list of all arguments that you can use so far:
 | SignUI Prompt         | `s`  | Prompt      | Changes the prompt to become a [SignUI Prompt](https://github.com/CyR1en/CommandPrompter/wiki/Prompts#signui-prompt) |
 | Disable Sanitation    | `ds` | Prompt      | Disables input sanitation for a specific prompt              |
 | Permission Attachment | `pa` | PromptQueue | Attach permissions set on the `config.yml` to the executing player. [Permission Attachment](https://github.com/CyR1en/CommandPrompter/wiki/Permission-Attachment) |
+| Post Command | `exa` | PromptQueue | Add a command to execute after completion. [PostCommand](https://github.com/CyR1en/CommandPrompter/wiki/Post-Completion-Command-(PostCommand)) |
 
