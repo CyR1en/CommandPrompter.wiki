@@ -13,6 +13,7 @@
 - [Prompt and PromptQueue Arguments](https://github.com/CyR1en/CommandPrompter/wiki/Prompt-and-PromptQueue-Arguments)
 - [For plugins that don't support CommandPrompter](https://github.com/CyR1en/CommandPrompter/wiki/For-Plugins-That-Doesn't-Support-CommandPrompter)
 - [PromptResponseListener Priority](https://github.com/CyR1en/CommandPrompter/wiki/PromptResponseListener-Priority)
+- [PostCommand](https://github.com/CyR1en/CommandPrompter/wiki/Post-Completion-Command-(PostCommand))
 
 #### Troubleshooting
 - [Troubleshoot page](https://github.com/CyR1en/CommandPrompter/wiki/Troubleshooting)
