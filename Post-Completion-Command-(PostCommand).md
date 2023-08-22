@@ -17,3 +17,11 @@ An additional feature is the ability to put placeholders if you want to use one 
 /sampleCommand <what do you want to say> <-exa say p:0>
 ```
 let's say, I enter `Hello World!` on the text prompt, the command to execute at the end should be `/say Hello World!`
+
+### Multiple Post Command
+Another feature available starting from `2.3.0` is the ability to have more than one `Post Command`.
+Here's an example of this.
+```
+/time set <enter time to set> <-exa broadcast Time set to &cp:0> <-exa weather clear> <-exa broadcast Weather cleared!>
+```
+The main command is `/time set` however, we have three post commands that also clear the weather and also broadcast that the time and weather had been changed.
