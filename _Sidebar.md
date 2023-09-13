@@ -14,6 +14,7 @@
 - [For plugins that don't support CommandPrompter](https://github.com/CyR1en/CommandPrompter/wiki/For-Plugins-That-Doesn't-Support-CommandPrompter)
 - [PromptResponseListener Priority](https://github.com/CyR1en/CommandPrompter/wiki/PromptResponseListener-Priority)
 - [Post Command](https://github.com/CyR1en/CommandPrompter/wiki/Post-Completion-Command-(PostCommand))
+- [Input Validation](https://github.com/CyR1en/CommandPrompter/wiki/Input-Validation)
 
 #### Troubleshooting
 - [Troubleshoot page](https://github.com/CyR1en/CommandPrompter/wiki/Troubleshooting)
