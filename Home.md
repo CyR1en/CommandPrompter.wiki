@@ -1,3 +1,3 @@
-## Welcome to the CommandPrompter wiki!
+## Wiki moved to GitBook
 
-To get started, select one of the following links on the sidebar.
+[![](https://cdn.icon-icons.com/icons2/2699/PNG/512/gitbook_logo_icon_169117.png)](https://cyr1en.gitbook.io/commandprompter/)
